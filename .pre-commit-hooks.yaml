@@ -1,0 +1,6 @@
+- id: uk-english
+  name: British spelling
+  description: Report American spellings in Markdown and text files.
+  entry: uk-english
+  language: python
+  types_or: [markdown, plain-text]

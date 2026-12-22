@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "uk-english"
+version = "0.1.0"
+description = "American to British English spelling for prose, Markdown and HTML. Leaves URLs, code, tags and proper names alone."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Small Voyage", email = "info@smallvoyage.com" }]
+keywords = ["british english", "american english", "spelling", "en-gb", "localisation", "markdown", "copy editing"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Natural Language :: English",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Text Processing :: Linguistic",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.scripts]
+uk-english = "uk_english.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/Small-Voyage/uk-english"
+Source = "https://github.com/Small-Voyage/uk-english"
+Issues = "https://github.com/Small-Voyage/uk-english/issues"
+"Used in production" = "https://www.smallvoyage.com/"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/uk_english"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
